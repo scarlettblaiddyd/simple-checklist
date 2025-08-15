@@ -1,0 +1,48 @@
+@import './base.css';
+@import 'tailwindcss';
+
+@theme {
+  --color-neutral: var(--color-gray-700);
+
+  --color-primary: var(--color-primary-500);
+  --color-primary-bg: var(--color-primary-800);
+  --color-primary-100: oklch(0.9103 0.0419 70.41);
+  --color-primary-200: oklch(0.8309 0.0814 70.41);
+  --color-primary-300: oklch(0.7985 0.1135 70.41);
+  --color-primary-400: oklch(0.7456 0.148 70.41);
+  --color-primary-500: oklch(0.6838 0.1431 70.41);
+  --color-primary-600: oklch(0.5956 0.111 70.41);
+  --color-primary-700: oklch(0.5162 0.1085 70.41);
+  --color-primary-800: oklch(0.3132 0.0518 70.41);
+  --color-primary-900: oklch(0.2691 0.0419 70.41);
+
+  --color-brit: oklch(0.5338 0.2269 293.82);
+  --color-brit-100: oklch(0.875 0.0444 293.82);
+  --color-brit-200: oklch(0.8221 0.074 293.82);
+  --color-brit-300: oklch(0.7485 0.1184 293.82);
+
+  --color-neon-pink: oklch(0.6517 0.2431 355.02);
+  --color-neon-blue: oklch(0.4799 0.2984 276.34);
+  --color-neon-dark-purple: oklch(0.3809 0.1801 300.981);
+  --color-neon-purple: oklch(0.556 0.295202 300.981);
+  --color-neon-light-blue: oklch(0.9034 0.1552 191.72);
+}
+
+@layer base {
+  [data-theme='neon'] {
+    --color-primary: var(--color-neon-light-blue);
+    --color-primary-bg: var(--color-neon-dark-purple);
+    --color-secondary: var(--color-neon-blue);
+  }
+}
+
+html {
+  padding: 2rem;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+}
